@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-plum: #7A1F5C;
+  --color-plum-dark: #5E1646;
+  --color-granite: #17171B;
+  --color-cream: #FAF6F1;
+  --color-whatsapp: #1E6B45;
+  --color-whatsapp-dark: #155234;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-granite);
+}
+
+h1, h2, h3, .font-serif {
+  font-family: var(--font-serif);
+}
