@@ -3,9 +3,6 @@ import { formatPrice, getSettings, type Product } from "../lib/products";
 
 export function ProductCard({ product }: { product: Product }) {
   const settings = getSettings();
-  const waText = encodeURIComponent(
-    `Hello ${settings.businessName}, I would like a quote for ${product.code} (${product.name}).`
-  );
 
   return (
     <article className="flex flex-col overflow-hidden rounded-2xl border border-black/10 bg-white shadow-sm">
